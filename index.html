@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NORM｜no more normal</title>
+<meta name="description" content="NORM 精選手機殼。逛完直接到蝦皮下單。">
+<link rel="icon" href="assets/norm-n.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a href="#top" class="mark" aria-label="NORM 首頁"><img src="assets/norm-n.png" alt=""></a>
+  <nav class="nav"><a href="#shelf">商品</a><a href="#how">怎麼買</a><a id="shopTop" href="#" target="_blank" rel="noopener">蝦皮賣場</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="主打商品">
+    <div class="slides" id="slides">
+      <article class="slide dark">
+        <div class="say">
+          <h1 class="big"><img src="assets/norm-logo-w.png" alt="NORM"></h1>
+          <p class="tag">少一點平凡。</p>
+          <a class="btn" href="#shelf" data-go="cocoola">看皓月白</a>
+        </div>
+        <div class="shot"><img src="assets/hero-moon.jpg" alt="Cocoola 靈動系列 皓月白手機殼，背後是滿月"></div>
+      </article>
+      <article class="slide dark art">
+        <picture class="bgp"><source media="(min-width:900px)" srcset="assets/hero/alcantara_wide.webp"><img src="assets/hero/alcantara_tall.webp" alt="Alcantara 麂皮觸感手機殼 水泥灰，背後是清水混凝土圓環"></picture>
+        <div class="say">
+          <p class="kicker">NORM × Alcantara</p>
+          <h2>麂皮觸感<br>水泥灰</h2>
+          <a class="btn" href="#shelf" data-go="alcantara">看商品</a>
+        </div>
+      </article>
+      <article class="slide dark art">
+        <picture class="bgp"><source media="(min-width:900px)" srcset="assets/hero/melkco_wide.webp"><img src="assets/hero/melkco_tall.webp" alt="Melkco 真皮手機殼，背後是雪山"></picture>
+        <div class="say">
+          <p class="kicker">Melkco</p>
+          <h2>真皮<br>手機殼</h2>
+          <a class="btn" href="#shelf" data-go="melkco">看商品</a>
+        </div>
+      </article>
+      <article class="slide dark art">
+        <picture class="bgp"><source media="(min-width:900px)" srcset="assets/hero/clear_wide.webp"><img src="assets/hero/clear_tall.webp" alt="NORM CLEAR 透明手機殼，背後是冰川"></picture>
+        <div class="say">
+          <p class="kicker">NORM CLEAR</p>
+          <h2>透明<br>手機殼</h2>
+          <a class="btn" href="#shelf" data-go="clear">看商品</a>
+        </div>
+      </article>
+    </div>
+    <button class="harrow l" id="hprev" aria-label="上一張"></button>
+    <button class="harrow r" id="hnext" aria-label="下一張"></button>
+    <div class="hdots" id="hdots" role="tablist" aria-label="切換主打"></div>
+  </section>
+
+  <section class="shelf" id="shelf">
+    <h2>逛逛商品</h2>
+    <p class="hint">左右滑動，點一款看資料</p>
+    <div class="railwrap">
+      <button class="rarrow l" id="rprev" aria-label="往左看"></button>
+      <div class="rail" id="rail" tabindex="0" aria-label="商品，可左右滑動或拖動"><div class="track" id="track"></div></div>
+      <button class="rarrow r" id="rnext" aria-label="往右看"></button>
+    </div>
+    <a class="pop" id="pop" href="#" target="_blank" rel="noopener" hidden></a>
+    <button class="popx" id="popx" aria-label="關閉" hidden>×</button>
+  </section>
+
+  <section class="how" id="how">
+    <h2>怎麼買</h2>
+    <p>看到喜歡的，按「到蝦皮看詳情」。選規格、付款、收貨都在蝦皮完成。這個網站不收款，也不蒐集個人資料。</p>
+    <p class="fine">價格、庫存與規格以蝦皮頁面為準，網站更新可能有時間差。商品照片僅供參考。</p>
+    <a class="btn" id="shopHow" href="#" target="_blank" rel="noopener">前往蝦皮賣場</a>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/norm-wordmark.png" alt="NORM no more normal">
+  <a href="https://www.instagram.com/norm_select/" target="_blank" rel="noopener">Instagram @norm_select</a>
+</footer>
+<script src="data/products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
